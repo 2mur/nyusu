@@ -1,0 +1,12 @@
+google-cloud-storage>=2.14.0
+google-cloud-firestore>=2.14.0
+google-genai>=1.60.0
+huggingface-hub>=0.29.0
+pinecone>=5.0.0
+pydantic>=2.7.0
+pillow>=10.2.0
+requests>=2.31.0
+numpy>=1.26.4
+python-dotenv>=1.0.1
+kokoro>=0.9.4
+soundfile>=0.12.1

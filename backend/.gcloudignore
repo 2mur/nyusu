@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+*.png
+*.ogg
+*.wav
+cloud-news-pipeline-lite/
+.git/
+deployment.md
+local_book_processor.py
